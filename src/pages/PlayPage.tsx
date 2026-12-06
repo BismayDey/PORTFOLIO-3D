@@ -84,6 +84,7 @@ export default function PlayPage() {
     description:
       "Four playable browser games built with Three.js, WebGL and Canvas — proof that Bismay Dey builds real web games, not just landing pages. Play free, no signup.",
     path: "/play",
+    image: `${SITE_URL}/og-play.jpg`,
     jsonLd: GAMES.map((g) => ({
       "@context": "https://schema.org",
       "@type": "VideoGame",

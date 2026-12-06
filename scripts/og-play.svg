@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Source for public/og-play.jpg (1200x630 share image). Edit here, then re-render to JPG. -->
+  <defs>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop offset="0" stop-color="#d8b4fe"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="headline" x1="0" x2="1">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="0.5" stop-color="#d8b4fe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" x2="1">
+      <stop offset="0" stop-color="#9333ea"/>
+      <stop offset="1" stop-color="#c026d3"/>
+    </linearGradient>
+    <linearGradient id="heroImg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity=".35"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".35" cy=".3" r=".75">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset=".45" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </radialGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171226"/>
+      <stop offset="1" stop-color="#0b0814"/>
+    </linearGradient>
+
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity=".7"/>
+    </filter>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#c026d3" flood-opacity=".55"/>
+    </filter>
+
+    <!-- two star tiles with co-prime sizes so the repeat never lines up -->
+    <pattern id="starsA" width="173" height="173" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="20" r="1.1" fill="#fff" opacity=".7"/>
+      <circle cx="88" cy="9" r=".8" fill="#fff" opacity=".45"/>
+      <circle cx="140" cy="61" r="1.3" fill="#fff" opacity=".6"/>
+      <circle cx="47" cy="97" r=".7" fill="#fff" opacity=".4"/>
+      <circle cx="119" cy="132" r="1" fill="#fff" opacity=".55"/>
+      <circle cx="23" cy="156" r=".9" fill="#fff" opacity=".35"/>
+    </pattern>
+    <pattern id="starsB" width="241" height="241" patternUnits="userSpaceOnUse">
+      <circle cx="64" cy="41" r=".9" fill="#fff" opacity=".5"/>
+      <circle cx="199" cy="88" r="1.4" fill="#e9d5ff" opacity=".7"/>
+      <circle cx="31" cy="180" r="1.1" fill="#a5f3fc" opacity=".5"/>
+      <circle cx="150" cy="211" r=".8" fill="#fff" opacity=".4"/>
+      <circle cx="226" cy="7" r=".7" fill="#fff" opacity=".35"/>
+    </pattern>
+
+    <symbol id="sparkle" viewBox="-10 -10 20 20">
+      <path d="M0-10C1 -2 2-1 10 0C2 1 1 2 0 10C-1 2-2 1-10 0C-2-1-1-2 0-10Z"/>
+    </symbol>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="#05030a"/>
+  <circle cx="180" cy="40" r="260" fill="#7c3aed" opacity=".35" filter="url(#blur)"/>
+  <circle cx="1020" cy="200" r="240" fill="#c026d3" opacity=".28" filter="url(#blur)"/>
+  <circle cx="860" cy="620" r="220" fill="#0891b2" opacity=".25" filter="url(#blur)"/>
+  <rect width="1200" height="630" fill="url(#starsA)"/>
+  <rect width="1200" height="630" fill="url(#starsB)"/>
+
+  <!-- ============ left: message ============ -->
+  <g font-family="Segoe UI, system-ui, -apple-system, sans-serif">
+    <!-- brand mark -->
+    <rect x="72" y="62" width="44" height="44" rx="12" fill="url(#brand)"/>
+    <path d="M88 76l-7 8 7 8M100 76l7 8-7 8M96.5 74l-5 20" fill="none" stroke="#1a0b2e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="93" font-size="23" font-weight="800" letter-spacing="2.5" fill="url(#brand)">BISMAY DEY</text>
+
+    <text x="70" y="222" font-size="86" font-weight="800" fill="#fff" letter-spacing="-2">Build a</text>
+    <text x="70" y="314" font-size="86" font-weight="800" fill="#fff" letter-spacing="-2">website for</text>
+    <text x="70" y="406" font-size="86" font-weight="800" fill="url(#headline)" letter-spacing="-2">yourself.</text>
+
+    <text x="74" y="458" font-size="22" fill="#a1a1aa">Web apps · E-commerce · AI · Browser games</text>
+
+    <!-- CTA -->
+    <g filter="url(#glow)">
+      <rect x="72" y="498" width="236" height="56" rx="28" fill="url(#cta)"/>
+    </g>
+    <text x="102" y="533" font-size="21" font-weight="700" fill="#fff">Let's build yours</text>
+    <path d="M276 526h14m-6-6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="332" y="533" font-size="20" font-weight="600" fill="#d4d4d8">bismaydey.in</text>
+  </g>
+
+  <!-- ============ right: browser mockup ============ -->
+  <ellipse cx="900" cy="470" rx="260" ry="40" fill="#7c3aed" opacity=".35" filter="url(#blur)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="660" y="96" width="470" height="350" rx="18" fill="url(#window)" stroke="#ffffff" stroke-opacity=".14"/>
+  </g>
+  <!-- title bar -->
+  <path d="M660 114a18 18 0 0 1 18-18h434a18 18 0 0 1 18 18v24H660z" fill="#ffffff" fill-opacity=".04"/>
+  <line x1="660" y1="138" x2="1130" y2="138" stroke="#ffffff" stroke-opacity=".08"/>
+  <circle cx="684" cy="117" r="6" fill="#ff5f57"/>
+  <circle cx="704" cy="117" r="6" fill="#febc2e"/>
+  <circle cx="724" cy="117" r="6" fill="#28c840"/>
+  <rect x="770" y="105" width="260" height="24" rx="12" fill="#ffffff" fill-opacity=".07"/>
+  <path d="M787 115v-2.5a4 4 0 0 1 8 0v2.5" fill="none" stroke="#86efac" stroke-width="1.6"/>
+  <rect x="785" y="114.5" width="12" height="9" rx="2" fill="#86efac"/>
+  <text x="806" y="122" font-family="Segoe UI, system-ui, sans-serif" font-size="13" fill="#d4d4d8">yourbrand.com</text>
+
+  <!-- page: nav -->
+  <rect x="684" y="158" width="64" height="10" rx="5" fill="url(#brand)"/>
+  <rect x="966" y="160" width="30" height="6" rx="3" fill="#fff" opacity=".25"/>
+  <rect x="1006" y="160" width="30" height="6" rx="3" fill="#fff" opacity=".25"/>
+  <rect x="1046" y="155" width="60" height="16" rx="8" fill="url(#cta)"/>
+
+  <!-- page: hero copy -->
+  <rect x="684" y="196" width="210" height="18" rx="5" fill="#fff" opacity=".92"/>
+  <rect x="684" y="222" width="160" height="18" rx="5" fill="url(#headline)"/>
+  <rect x="684" y="254" width="196" height="7" rx="3.5" fill="#fff" opacity=".22"/>
+  <rect x="684" y="268" width="150" height="7" rx="3.5" fill="#fff" opacity=".22"/>
+  <rect x="684" y="290" width="100" height="30" rx="15" fill="url(#cta)"/>
+  <rect x="794" y="290" width="84" height="30" rx="15" fill="none" stroke="#fff" stroke-opacity=".25"/>
+
+  <!-- page: hero visual (nod to the 3D portfolio orb) -->
+  <rect x="920" y="186" width="186" height="140" rx="14" fill="url(#heroImg)"/>
+  <circle cx="1013" cy="256" r="44" fill="url(#orb)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1">
+    <ellipse cx="1013" cy="256" rx="44" ry="15"/>
+    <ellipse cx="1013" cy="256" rx="15" ry="44"/>
+    <ellipse cx="1013" cy="256" rx="64" ry="20" transform="rotate(-18 1013 256)" stroke="#67e8f9" stroke-opacity=".6" stroke-dasharray="3 5"/>
+  </g>
+  <circle cx="1071" cy="238" r="4" fill="#67e8f9"/>
+
+  <!-- page: feature cards -->
+  <g>
+    <rect x="684" y="346" width="132" height="76" rx="10" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+    <rect x="698" y="360" width="20" height="20" rx="6" fill="#fcd34d" opacity=".9"/>
+    <rect x="698" y="390" width="90" height="7" rx="3.5" fill="#fff" opacity=".35"/>
+    <rect x="698" y="404" width="64" height="6" rx="3" fill="#fff" opacity=".18"/>
+
+    <rect x="828" y="346" width="132" height="76" rx="10" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+    <rect x="842" y="360" width="20" height="20" rx="6" fill="#c084fc" opacity=".9"/>
+    <rect x="842" y="390" width="90" height="7" rx="3.5" fill="#fff" opacity=".35"/>
+    <rect x="842" y="404" width="64" height="6" rx="3" fill="#fff" opacity=".18"/>
+
+    <rect x="972" y="346" width="132" height="76" rx="10" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".08"/>
+    <rect x="986" y="360" width="20" height="20" rx="6" fill="#67e8f9" opacity=".9"/>
+    <rect x="986" y="390" width="90" height="7" rx="3.5" fill="#fff" opacity=".35"/>
+    <rect x="986" y="404" width="64" height="6" rx="3" fill="#fff" opacity=".18"/>
+  </g>
+
+  <!-- cursor clicking the hero button -->
+  <path d="M760 304l0 26 7-6 5 11 5-2-5-11 9 0z" fill="#fff" stroke="#05030a" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- ============ floating code card ============ -->
+  <g filter="url(#shadow)">
+    <rect x="628" y="408" width="262" height="150" rx="14" fill="#110d1f" stroke="#a855f7" stroke-opacity=".45"/>
+  </g>
+  <circle cx="648" cy="428" r="4" fill="#ffffff" opacity=".2"/>
+  <circle cx="662" cy="428" r="4" fill="#ffffff" opacity=".2"/>
+  <circle cx="676" cy="428" r="4" fill="#ffffff" opacity=".2"/>
+  <g font-family="Cascadia Code, Consolas, ui-monospace, monospace" font-size="15">
+    <text x="648" y="462"><tspan fill="#c084fc">const</tspan><tspan fill="#e4e4e7"> site = </tspan><tspan fill="#67e8f9">build</tspan><tspan fill="#e4e4e7">({</tspan></text>
+    <text x="666" y="486"><tspan fill="#e4e4e7">for: </tspan><tspan fill="#fcd34d">"you"</tspan><tspan fill="#e4e4e7">,</tspan></text>
+    <text x="666" y="510"><tspan fill="#e4e4e7">fast: </tspan><tspan fill="#f472b6">true</tspan><tspan fill="#e4e4e7">,</tspan></text>
+    <text x="648" y="534"><tspan fill="#e4e4e7">});</tspan><tspan fill="#71717a" dx="16">// shipped ✓</tspan></text>
+  </g>
+
+  <!-- ============ floating phone (responsive) ============ -->
+  <g filter="url(#shadow)">
+    <rect x="1066" y="300" width="104" height="200" rx="20" fill="#0d0a17" stroke="#ffffff" stroke-opacity=".2" stroke-width="2"/>
+  </g>
+  <rect x="1100" y="310" width="36" height="7" rx="3.5" fill="#000" stroke="#ffffff" stroke-opacity=".12"/>
+  <rect x="1078" y="330" width="40" height="7" rx="3.5" fill="url(#brand)"/>
+  <rect x="1078" y="350" width="80" height="58" rx="9" fill="url(#heroImg)"/>
+  <circle cx="1118" cy="379" r="17" fill="url(#orb)"/>
+  <rect x="1078" y="418" width="70" height="9" rx="4" fill="#fff" opacity=".85"/>
+  <rect x="1078" y="433" width="54" height="9" rx="4" fill="url(#headline)"/>
+  <rect x="1078" y="452" width="80" height="5" rx="2.5" fill="#fff" opacity=".2"/>
+  <rect x="1078" y="468" width="56" height="18" rx="9" fill="url(#cta)"/>
+
+  <!-- sparkles -->
+  <use href="#sparkle" x="618" y="78" width="26" height="26" fill="#fcd34d"/>
+  <use href="#sparkle" x="1140" y="62" width="18" height="18" fill="#67e8f9"/>
+  <use href="#sparkle" x="1108" y="530" width="22" height="22" fill="#f472b6"/>
+  <use href="#sparkle" x="560" y="370" width="14" height="14" fill="#c084fc" opacity=".8"/>
+</svg>

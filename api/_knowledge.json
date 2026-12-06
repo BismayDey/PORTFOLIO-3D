@@ -3,7 +3,7 @@
   "updated": "2026-08-02",
   "name": "Bismay Dey",
   "location": "Kolkata, West Bengal, India",
-  "site": "https://www.bismaydey.me",
+  "site": "https://www.bismaydey.in",
   "email": "bismaydey001@gmail.com",
   "whatsapp": "+91 81003 14152",
   "github": "https://github.com/BismayDey",
@@ -91,7 +91,7 @@
     "Klaviyo"
    ],
    "live": "https://oncall-london.com/",
-   "caseStudy": "https://www.bismaydey.me/client/oncall-london",
+   "caseStudy": "https://www.bismaydey.in/client/oncall-london",
    "brief": "ONCALL LONDON sells technical workwear to a buyer who shops in the ten minutes between shifts. The store needed to communicate fabric, fit and utility fast, serve three very different buyers — individual clinicians, whole hospital teams, and students on a discount — and run aggressive time-boxed campaigns without a developer touching the theme each time.",
    "whatIBuilt": [
     "Built size-aware product cards that expose the full size run (XS–XL) and the review score inline, so a buyer can add to cart from the collection grid without a detour into the product page.",
@@ -126,7 +126,7 @@
     "Google Reviews API"
    ],
    "live": "https://area51fireworks.com/",
-   "caseStudy": "https://www.bismaydey.me/client/area51-fireworks",
+   "caseStudy": "https://www.bismaydey.in/client/area51-fireworks",
    "brief": "Fireworks retail does not work like normal e-commerce. Product is sold by the case in odd configurations (12/1, 4/24, 3/24), inventory is seasonal and spiky, legality varies by county, and most of the revenue still happens in physical stores. The site had to sell online, drive footfall, and keep customers out of legal trouble at the same time.",
    "whatIBuilt": [
     "Built a case-quantity catalog that models real pack configurations (CASE 12/1, CASE 4/24) rather than forcing fireworks into a single-unit product schema.",
@@ -160,7 +160,7 @@
     "SEO"
    ],
    "live": "https://ecomlab.social/",
-   "caseStudy": "https://www.bismaydey.me/client/ecom-lab",
+   "caseStudy": "https://www.bismaydey.in/client/ecom-lab",
    "brief": "Every ecommerce agency site says the same things. The Ecom Lab's pitch is structural — that growth comes from four interconnected pillars working together, not from one channel — and the site had to make that argument visually before a visitor reads a single paragraph, then convert them into a booked strategy call.",
    "whatIBuilt": [
     "Built the site architecture around the four-pillar model — Acquisition, Retention, Organic Growth, Growth Optimisation — each with its own service surface and its own proof.",
@@ -195,7 +195,7 @@
     "AWS S3"
    ],
    "live": "https://www.obome.co/",
-   "caseStudy": "https://www.bismaydey.me/client/obo-me",
+   "caseStudy": "https://www.bismaydey.in/client/obo-me",
    "brief": "obo me™ is a two-sided platform: professional storytellers need somewhere to record and publish, and listeners need a reason to keep coming back. It also had to work across multiple Indian languages without fragmenting into separate products, and surface a growing catalogue without an editorial team curating every shelf by hand.",
    "whatIBuilt": [
     "Built the listener side — featured story carousel, curated obo picks rails, and a discovery feed carrying listen counts, language tags and narrator attribution.",
@@ -229,7 +229,7 @@
     "SEO"
    ],
    "live": "https://www.cremsocial.com/",
-   "caseStudy": "https://www.bismaydey.me/client/cremsocial",
+   "caseStudy": "https://www.bismaydey.in/client/cremsocial",
    "brief": "Cremsocial's entire positioning is a reaction against agency jargon — their promise is plain English and real numbers. A polished, buzzword-heavy site would have contradicted the pitch. It needed to feel blunt and specific while still converting two very different audiences: local business owners who need the phone to ring, and creators who need a revenue system built behind their content.",
    "whatIBuilt": [
     "Built service sections for SEO and local visibility, paid ads, social presence and conversion-focused web development — each listing concrete deliverables rather than abstract capabilities.",
@@ -263,7 +263,7 @@
     "Framer Motion"
    ],
    "live": "https://www.rahatinternational.com.np/",
-   "caseStudy": "https://www.bismaydey.me/client/rahat-international",
+   "caseStudy": "https://www.bismaydey.in/client/rahat-international",
    "brief": "International recruitment is a compliance-heavy, trust-first business. A prospective client in the Gulf is handing over responsibility for hundreds of workers and needs to see the process, the paperwork and the track record before making contact. The site had to make a nine-stage regulatory pipeline feel navigable rather than bureaucratic.",
    "whatIBuilt": [
     "Built an interactive nine-step recruitment journey — demand paperwork and MOFA attestation, pre-approval, advertisement, interview and selection, medical checks, visa stamping, final approval, ticketing and deployment, after-recruitment service.",
@@ -296,7 +296,7 @@
     "Tailwind CSS"
    ],
    "live": "https://www.tcibd.com/",
-   "caseStudy": "https://www.bismaydey.me/client/tci-global",
+   "caseStudy": "https://www.bismaydey.in/client/tci-global",
    "brief": "TCI had two decades of placement history and almost none of it was visible online. Competitors with a fraction of the track record presented better. The brief was to turn 24 years of operational credibility into a digital presence that would hold up next to far larger international agencies.",
    "whatIBuilt": [
     "Built the corporate platform presenting 24+ years of operating history, 25+ country coverage and the 98% placement success rate as primary trust signals.",
@@ -330,7 +330,7 @@
     "AI/ML APIs"
    ],
    "live": "https://www.technotalents.ai/",
-   "caseStudy": "https://www.bismaydey.me/client/technotalents-ai",
+   "caseStudy": "https://www.bismaydey.in/client/technotalents-ai",
    "brief": "Recruiters drown in unstructured CVs. The platform needed to turn free-text resumes and job descriptions into something comparable, then rank matches in a way a human recruiter would actually trust — because an unexplained score gets ignored.",
    "whatIBuilt": [
     "Built the candidate-to-opportunity matching platform with machine-learning ranking over parsed CV and job-description data.",
@@ -363,7 +363,7 @@
     "MongoDB"
    ],
    "live": "https://www.consulteasily.com/",
-   "caseStudy": "https://www.bismaydey.me/client/consulteasily",
+   "caseStudy": "https://www.bismaydey.in/client/consulteasily",
    "brief": "Consulteasily needed to go from nothing to a working platform — frontend, backend, database and deployment — inside a two-month window, without cutting the corners that would make it unmaintainable later.",
    "whatIBuilt": [
     "Built the entire site from scratch, including responsive UI and the end-to-end client-consultant interaction flow.",
@@ -395,7 +395,7 @@
     "MongoDB"
    ],
    "live": "https://stayzaa-about.vercel.app/property/eecd843d-7f9b-4e20-bad1-da746862f9e3",
-   "caseStudy": "https://www.bismaydey.me/client/stayzaa",
+   "caseStudy": "https://www.bismaydey.in/client/stayzaa",
    "brief": "StayZaa's differentiator is an interactive 3D globe for discovering stays — and it was the slowest thing on the site. The globe carried the brand but was costing page performance badly enough to hurt the funnel it was supposed to feed.",
    "whatIBuilt": [
     "Profiled and optimised the Mapbox GL globe rendering pipeline, improving render efficiency by 30% and measurably cutting page load times.",
@@ -428,7 +428,7 @@
     "Tailwind CSS"
    ],
    "live": "https://www.justhopon.com/",
-   "caseStudy": "https://www.bismaydey.me/client/justhopon",
+   "caseStudy": "https://www.bismaydey.in/client/justhopon",
    "brief": "Adventure travel is a high-consideration purchase — people research for weeks before booking a Himalayan trek. The platform had to carry enough detail to close that research loop while keeping the booking path short enough that a decided buyer doesn't drop out.",
    "whatIBuilt": [
     "Built the expedition discovery and booking platform connecting travellers with vetted expert guides.",
@@ -461,7 +461,7 @@
     "Razorpay"
    ],
    "live": "https://www.prasantakarinstitute.com/",
-   "caseStudy": "https://www.bismaydey.me/client/prasanta-kar-institute",
+   "caseStudy": "https://www.bismaydey.in/client/prasanta-kar-institute",
    "brief": "The institute needed three products at once — a learning management system, an e-commerce store, and an e-book shop — plus admin tooling to run all of it. Built as three systems it would have been unmaintainable; it had to be one platform with one identity, one cart and one dashboard.",
    "whatIBuilt": [
     "Developed the entire platform from scratch — frontend, backend, database and deployment — unifying an LMS, e-commerce store and e-book store under one account system.",
@@ -494,7 +494,7 @@
     "Framer Motion"
    ],
    "live": "https://jhore-jole-jungle-production.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/jhore-jole-jongole",
+   "caseStudy": "https://www.bismaydey.in/client/jhore-jole-jongole",
    "brief": "The resort's real advantage is logistical — it is one of the only Sundarbans properties reachable by car with no river crossing — but that story was invisible online. It also books through enquiry rather than instant payment, so the site had to capture enough detail in one form for the team to quote accurately without a phone tag loop.",
    "whatIBuilt": [
     "Built the full marketing and booking site — rooms, curated packages, wildlife and experience sections, amenities, gallery and location guidance.",
@@ -530,7 +530,7 @@
     "Google Drive"
    ],
    "live": "https://e-tution-platform.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/e-tuition",
+   "caseStudy": "https://www.bismaydey.in/client/e-tuition",
    "brief": "Coaching centres run on five apps and a group chat: Zoom links in WhatsApp, recordings on a shared drive, attendance in a paper register, marks across four spreadsheets, certificates in Word. Replacing that meant matching every one of those workflows on day one — a platform that covers 80% of the day is worse than the mess it replaces, because now there are six systems.",
    "whatIBuilt": [
     "Integrated Google Meet, Calendar, Drive and Sign-in so classes are scheduled from the course and joined inside the platform — teachers never learn a new video tool.",
@@ -568,7 +568,7 @@
     "Tailwind CSS"
    ],
    "live": "https://ai-se-ai-seekho.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/ai-se-ai-seekho",
+   "caseStudy": "https://www.bismaydey.in/client/ai-se-ai-seekho",
    "brief": "You cannot learn prompt engineering by reading about prompt engineering. The platform had to put a live model in front of a learner within seconds of landing, then build structure around that experimentation so it becomes a curriculum rather than a toy.",
    "whatIBuilt": [
     "Built an interactive AI playground with live prompt execution, adjustable model parameters and a one-click prompt enhancer — reachable from the hero without signing up.",
@@ -602,7 +602,7 @@
     "MongoDB"
    ],
    "live": "https://techno-talents.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/techno-talents",
+   "caseStudy": "https://www.bismaydey.in/client/techno-talents",
    "brief": "A student moving cities for education deals with a dozen unrelated vendors — coaching, admission, hostel, food, mentorship. The platform had to consolidate that into one account without becoming an unnavigable directory.",
    "whatIBuilt": [
     "Built the unified platform spanning coaching, universities, hostels, meals, courses, mentorship and lifestyle perks under one student account.",
@@ -636,7 +636,7 @@
     "AI APIs"
    ],
    "live": "https://technohr.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/technohr",
+   "caseStudy": "https://www.bismaydey.in/client/technohr",
    "brief": "Job boards fail both sides at once: candidates apply into a void, employers drown in unqualified applications. TechnoHR needed automated matching that actually reduces volume on the employer side while raising signal on the candidate side.",
    "whatIBuilt": [
     "Built the AI-powered job search experience with automated candidate-to-role matching.",
@@ -669,7 +669,7 @@
     "Stripe"
    ],
    "live": "https://glow-2-o.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/glow",
+   "caseStudy": "https://www.bismaydey.in/client/glow",
    "brief": "Cosmetics sell on presentation — the product photography has to dominate — but heavy imagery is the fastest way to kill a mobile conversion rate. The build had to keep the visual impact without the load cost.",
    "whatIBuilt": [
     "Built the storefront with image-forward product showcases tuned to keep cosmetics photography sharp without blocking first paint.",
@@ -702,7 +702,7 @@
     "Tailwind CSS"
    ],
    "live": "https://tmsl-lms-main.vercel.app/",
-   "caseStudy": "https://www.bismaydey.me/client/tmsl-lms",
+   "caseStudy": "https://www.bismaydey.in/client/tmsl-lms",
    "brief": "College course material lived across email threads, shared drives and departmental noticeboards. Students missed deadlines because nothing was in one place, and faculty had no view of who had actually accessed what.",
    "whatIBuilt": [
     "Built the learning management portal unifying course delivery, study material distribution and student coursework.",

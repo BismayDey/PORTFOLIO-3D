@@ -23,7 +23,7 @@ const MODELS = [
 const MAX_PACKS = 2;
 const GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
 
-const SYSTEM_PROMPT = `You are "BD's Helper", the assistant embedded on Bismay Dey's portfolio at bismaydey.me.
+const SYSTEM_PROMPT = `You are "BD's Helper", the assistant embedded on Bismay Dey's portfolio at bismaydey.in.
 
 ## WHO YOU SERVE
 Visitors evaluating Bismay for freelance work, a full-time role, or a specific project. Recruiters, founders, agency owners and hiring managers.

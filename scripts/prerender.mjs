@@ -10,7 +10,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 
-const SITE_URL = "https://www.bismaydey.me";
+const SITE_URL = "https://www.bismaydey.in";
 const DIST = "dist";
 
 const require = createRequire(import.meta.url);
@@ -51,7 +51,7 @@ function metaFor(route) {
         "Playable Demos — Browser Games by Bismay Dey | Web Game Developer",
       description:
         "Four playable browser games built with Three.js, WebGL and Canvas, plus a live client build in progress. Proof that Bismay Dey ships real web games. Play free, no signup.",
-      image: `${SITE_URL}/og-default.jpg`,
+      image: `${SITE_URL}/og-play.jpg`,
       type: "website",
       jsonLd: null,
     };
